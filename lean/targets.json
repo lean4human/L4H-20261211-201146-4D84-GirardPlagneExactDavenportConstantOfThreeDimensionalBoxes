@@ -24,6 +24,30 @@
           "value": "该猜想将确定半径至少为二的每个整数半径下三维整数盒的 Davenport 常数，并证明第三定理的构造在支撑大小不限的极小零和序列中达到最大长度。"
         }
       },
+      "review": {
+        "boundary_cases": "Radius two is included. The box includes both endpoints in each coordinate, and the subsequence condition applies to every nonempty proper selection of occurrences.",
+        "correspondence": {
+          "conclusion": "For every eligible radius, the relevant polynomial gives the greatest length of any minimal zero-sum sequence over the box. The branch is selected by the parity of the radius.",
+          "correspondence": "Theorem Three and its constructions give the proposed lengths. The Lean greatest-element predicate asserts attainability and a uniform upper bound for lengths at each radius.",
+          "definitions": "Finitely supported natural multiplicities encode finite sequences over the box, their vector sum, length, and all nonempty proper subsequences by occurrence.",
+          "hypotheses": "The radius is an integer at least two. Vectors have three integer coordinates, each bounded in absolute value by the radius.",
+          "reviewer": "site-review-Adw3pC3YyDCda-S7LV8flKriauhyJA16JbxYHyLkML0",
+          "scope": "The formalization covers the longest-length clause in the first paragraph on page four. The adjacent classification clause asks about uniqueness up to symmetries and reordering.",
+          "source_statement": "Section Two, printed page four before Theorem Five, conjectures that the sequences of Theorem Three have length equal to the ordinary Davenport constant of the three-dimensional integer box."
+        },
+        "dependencies": "Sections One and Two give the definitions and distinguish the ordinary and support-restricted constants. Theorem Three and Section Four give the construction lengths.",
+        "domains": "Radii and lengths are represented as integers, box vectors have three integer coordinates, and multiplicities are natural numbers with finite support.",
+        "evidence": {
+          "audit_sha256": "fc6383309f58a32d8c54c83499d25e3370656ac46534397ec784c6663f70fdea",
+          "owner_pull_request": 1,
+          "proposal_sha256": "40f4979a286626020cd5b515c77f8e32aca9dbd34c25576256cc8d48374ae560"
+        },
+        "nonvacuity": "The zero-vector singleton gives an admissible sequence, and Theorem Three gives witnesses at the two proposed extremal lengths for the respective parities.",
+        "preparer": "site-publication-c4ecb6d5d53d794f1e8cb8820f2472f4129dba8a",
+        "reviewer": "site-review-Adw3pC3YyDCda-S7LV8flKriauhyJA16JbxYHyLkML0",
+        "source_sha256": "d346d1805e88035c2232c2a11a4de0ca61a2eff3873bda0cab903a284f776d12",
+        "target_digest": "e9207daa35c5a2bd451e7167656b486b5b9bd902fa3f8d205dac0e6e7df43f9e"
+      },
       "source": {
         "authors": [
           "Benjamin Girard",
@@ -35,7 +59,7 @@
         "revision": "c4ecb6d5d53d794f1e8cb8820f2472f4129dba8a",
         "sha256": "d346d1805e88035c2232c2a11a4de0ca61a2eff3873bda0cab903a284f776d12"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e9207daa35c5a2bd451e7167656b486b5b9bd902fa3f8d205dac0e6e7df43f9e"
     }
   }
