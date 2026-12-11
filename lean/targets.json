@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-201146-4D84-GirardPlagneExactDavenportConstantOfThreeDimensionalBoxes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $m\\ge 2$, let $B_m=\\{-m,-m+1,\\ldots,m\\}^{3}\\subseteq\\mathbb{Z}^{3}$. Let $D(B_m)$ be the greatest length of a minimal zero-sum sequence over $B_m$, with arbitrary support size. Girard and Plagne conjecture that for every such $m$,\n\n$$\nD(B_m)=\n\\begin{cases}\n16m^{3}-16m^{2}+10m-2 & \\text{if }m\\text{ is odd},\\\\\n16m^{3}-16m^{2}+8m-1 & \\text{if }m\\text{ is even}.\n\\end{cases}\n$$",
+          "title": "Girard–Plagne conjecture on the exact Davenport constant of three-dimensional integer boxes",
+          "value": "The conjecture would determine the exact three-dimensional Davenport constant at every integer radius of at least two and show that the lengths realized in Theorem Three are greatest among minimal zero-sum sequences with arbitrary support size."
+        },
+        "zh": {
+          "statement": "对每个整数 $m\\ge 2$，令 $B_m=\\{-m,-m+1,\\ldots,m\\}^{3}\\subseteq\\mathbb{Z}^{3}$。记 $D(B_m)$ 为 $B_m$ 中极小零和序列的最大长度，支撑大小不限。Girard 与 Plagne 猜想，对每个这样的 $m$，均有\n\n$$\nD(B_m)=\n\\begin{cases}\n16m^{3}-16m^{2}+10m-2 & \\text{若 }m\\text{ 为奇数},\\\\\n16m^{3}-16m^{2}+8m-1 & \\text{若 }m\\text{ 为偶数}.\n\\end{cases}\n$$",
+          "title": "Girard 与 Plagne 关于三维整数盒 Davenport 常数精确值的猜想",
+          "value": "该猜想将确定半径至少为二的每个整数半径下三维整数盒的 Davenport 常数，并证明第三定理的构造在支撑大小不限的极小零和序列中达到最大长度。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Benjamin Girard",
+          "Alain Plagne"
+        ],
+        "locator": "Section Two, printed page four, opening paragraph before Theorem Five, first conjectural clause.",
+        "path": "README.md",
+        "prior_credit": "Benjamin Girard and Alain Plagne proposed the exact equality and proved the construction lower bound in Theorem Three.",
+        "revision": "c4ecb6d5d53d794f1e8cb8820f2472f4129dba8a",
+        "sha256": "d346d1805e88035c2232c2a11a4de0ca61a2eff3873bda0cab903a284f776d12"
+      },
+      "state": "preparing",
+      "target_digest": "e9207daa35c5a2bd451e7167656b486b5b9bd902fa3f8d205dac0e6e7df43f9e"
+    }
+  }
 }
