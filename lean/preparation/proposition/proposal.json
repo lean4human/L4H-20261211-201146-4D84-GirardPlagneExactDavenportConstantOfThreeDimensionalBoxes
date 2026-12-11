@@ -1,0 +1,118 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For each integer $m\\ge 2$, let $B_m=\\{-m,-m+1,\\ldots,m\\}^{3}\\subseteq\\mathbb{Z}^{3}$.",
+      "id": "integer-radius",
+      "lean_fragment": "  ∀ m : ℤ, 2 ≤ m →\n    IsGreatest (lengths m)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "let $B_m=\\{-m,-m+1,\\ldots,m\\}^{3}\\subseteq\\mathbb{Z}^{3}$.",
+      "id": "integer-box",
+      "lean_fragment": "    {length | ∃ terms : (Fin 3 → ℤ) →₀ ℕ,\n      (∀ v ∈ terms.support, ∀ i : Fin 3, |v i| ≤ m) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A sequence over the box is a finite list of vectors in the box, with repetitions allowed. Its length counts every occurrence.",
+      "id": "multiplicities-and-length",
+      "lean_fragment": "      length = terms.sum (fun _ multiplicity => (multiplicity : ℤ))}",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "A nonempty sequence is minimal zero-sum if its vector sum is zero",
+      "id": "nonempty-zero-sum",
+      "lean_fragment": "      terms ≠ 0 ∧\n      total terms = 0 ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "and every nonempty proper subsequence has nonzero vector sum. A subsequence selects individual occurrences of terms.",
+      "id": "proper-subsequences",
+      "lean_fragment": "      (∀ subterms : (Fin 3 → ℤ) →₀ ℕ,\n        (∀ v : Fin 3 → ℤ, subterms v ≤ terms v) →\n        subterms ≠ 0 →\n        subterms ≠ terms →\n        total subterms ≠ 0) ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Let $D(B_m)$ be the greatest length of a minimal zero-sum sequence over $B_m$, with arbitrary support size.",
+      "id": "unrestricted-greatest-length",
+      "lean_fragment": "  ∀ m : ℤ, 2 ≤ m →\n    IsGreatest (lengths m)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "16m^{3}-16m^{2}+10m-2 & \\text{if }m\\text{ is odd},\\\\",
+      "id": "odd-radius-value",
+      "lean_fragment": "(if m % 2 = 1 then 16 * m ^ 3 - 16 * m ^ 2 + 10 * m - 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "16m^{3}-16m^{2}+8m-1 & \\text{if }m\\text{ is even}.",
+      "id": "even-radius-value",
+      "lean_fragment": "else 16 * m ^ 3 - 16 * m ^ 2 + 8 * m - 1)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-c4ecb6d5d53d794f1e8cb8820f2472f4129dba8a",
+  "reading": {
+    "en": {
+      "contribution": "A proof would determine the unrestricted Davenport constant at every eligible radius, using the odd and even construction lengths of Theorem Three.",
+      "credit": "Benjamin Girard and Alain Plagne posed the conjecture. Their Theorem Three gives the attained lower bound from four-vector constructions at odd and even radii.",
+      "motivation": "The conjecture asks whether the explicit constructions attain the maximum length of a minimal zero-sum sequence in each three-dimensional integer box of integer radius at least two, allowing every support size.",
+      "statement": "For each integer $m\\ge 2$, let $B_m=\\{-m,-m+1,\\ldots,m\\}^{3}\\subseteq\\mathbb{Z}^{3}$. Let $D(B_m)$ be the greatest length of a minimal zero-sum sequence over $B_m$, with arbitrary support size. Girard and Plagne conjecture that for every such $m$,\n\n$$\nD(B_m)=\n\\begin{cases}\n16m^{3}-16m^{2}+10m-2 & \\text{if }m\\text{ is odd},\\\\\n16m^{3}-16m^{2}+8m-1 & \\text{if }m\\text{ is even}.\n\\end{cases}\n$$",
+      "title": "Girard–Plagne conjecture on the exact Davenport constant of three-dimensional integer boxes"
+    },
+    "zh": {
+      "contribution": "证明该猜想将确定每个适用半径下三维整数盒的 Davenport 常数，奇数半径与偶数半径的值分别由第三定理中的构造长度给出。",
+      "credit": "Benjamin Girard 与 Alain Plagne 提出了这项猜想，并在第三定理中给出奇偶两类半径下由四个不同支撑向量实现的长度下界。",
+      "motivation": "这项猜想问的是，在每个整数半径至少为二的三维整数盒中，论文的显式构造是否在所有支撑大小的极小零和序列中达到最大长度。",
+      "statement": "对每个整数 $m\\ge 2$，令 $B_m=\\{-m,-m+1,\\ldots,m\\}^{3}\\subseteq\\mathbb{Z}^{3}$。记 $D(B_m)$ 为 $B_m$ 中极小零和序列的最大长度，支撑大小不限。Girard 与 Plagne 猜想，对每个这样的 $m$，均有\n\n$$\nD(B_m)=\n\\begin{cases}\n16m^{3}-16m^{2}+10m-2 & \\text{若 }m\\text{ 为奇数},\\\\\n16m^{3}-16m^{2}+8m-1 & \\text{若 }m\\text{ 为偶数}.\n\\end{cases}\n$$",
+      "title": "Girard 与 Plagne 关于三维整数盒 Davenport 常数精确值的猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-201146-4D84-GirardPlagneExactDavenportConstantOfThreeDimensionalBoxes",
+  "review_scope": {
+    "boundary_cases": "Radius two is included. The box includes both endpoints in each coordinate, and the subsequence condition applies to every nonempty proper selection of occurrences.",
+    "correspondence": {
+      "conclusion": "For every eligible radius, the relevant polynomial gives the greatest length of any minimal zero-sum sequence over the box. The branch is selected by the parity of the radius.",
+      "correspondence": "Theorem Three and its constructions give the proposed lengths. The Lean greatest-element predicate asserts attainability and a uniform upper bound for lengths at each radius.",
+      "definitions": "Finitely supported natural multiplicities encode finite sequences over the box, their vector sum, length, and all nonempty proper subsequences by occurrence.",
+      "hypotheses": "The radius is an integer at least two. Vectors have three integer coordinates, each bounded in absolute value by the radius.",
+      "reviewer": "site-review-Adw3pC3YyDCda-S7LV8flKriauhyJA16JbxYHyLkML0",
+      "scope": "The formalization covers the longest-length clause in the first paragraph on page four. The adjacent classification clause asks about uniqueness up to symmetries and reordering.",
+      "source_statement": "Section Two, printed page four before Theorem Five, conjectures that the sequences of Theorem Three have length equal to the ordinary Davenport constant of the three-dimensional integer box."
+    },
+    "dependencies": "Sections One and Two give the definitions and distinguish the ordinary and support-restricted constants. Theorem Three and Section Four give the construction lengths.",
+    "domains": "Radii and lengths are represented as integers, box vectors have three integer coordinates, and multiplicities are natural numbers with finite support.",
+    "nonvacuity": "The zero-vector singleton gives an admissible sequence, and Theorem Three gives witnesses at the two proposed extremal lengths for the respective parities.",
+    "preparer": "site-publication-c4ecb6d5d53d794f1e8cb8820f2472f4129dba8a",
+    "reviewer": "site-review-Adw3pC3YyDCda-S7LV8flKriauhyJA16JbxYHyLkML0",
+    "source_sha256": "d346d1805e88035c2232c2a11a4de0ca61a2eff3873bda0cab903a284f776d12",
+    "target_digest": "e9207daa35c5a2bd451e7167656b486b5b9bd902fa3f8d205dac0e6e7df43f9e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Benjamin Girard",
+      "Alain Plagne"
+    ],
+    "locator": "Section Two, printed page four, opening paragraph before Theorem Five, first conjectural clause.",
+    "path": "README.md",
+    "prior_credit": "Benjamin Girard and Alain Plagne proposed the exact equality and proved the construction lower bound in Theorem Three.",
+    "revision": "c4ecb6d5d53d794f1e8cb8820f2472f4129dba8a",
+    "sha256": "d346d1805e88035c2232c2a11a4de0ca61a2eff3873bda0cab903a284f776d12"
+  },
+  "source_digest": "d346d1805e88035c2232c2a11a4de0ca61a2eff3873bda0cab903a284f776d12",
+  "sources": {
+    "README.md": {
+      "sha256": "d346d1805e88035c2232c2a11a4de0ca61a2eff3873bda0cab903a284f776d12"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  let total : ((Fin 3 → ℤ) →₀ ℕ) → (Fin 3 → ℤ) :=\n    fun terms => terms.sum (fun v multiplicity => (multiplicity : ℤ) • v)\n  let lengths : ℤ → Set ℤ := fun m =>\n    {length | ∃ terms : (Fin 3 → ℤ) →₀ ℕ,\n      (∀ v ∈ terms.support, ∀ i : Fin 3, |v i| ≤ m) ∧\n      terms ≠ 0 ∧\n      total terms = 0 ∧\n      (∀ subterms : (Fin 3 → ℤ) →₀ ℕ,\n        (∀ v : Fin 3 → ℤ, subterms v ≤ terms v) →\n        subterms ≠ 0 →\n        subterms ≠ terms →\n        total subterms ≠ 0) ∧\n      length = terms.sum (fun _ multiplicity => (multiplicity : ℤ))}\n  ∀ m : ℤ, 2 ≤ m →\n    IsGreatest (lengths m)\n      (if m % 2 = 1 then 16 * m ^ 3 - 16 * m ^ 2 + 10 * m - 2\n       else 16 * m ^ 3 - 16 * m ^ 2 + 8 * m - 1)\n",
+    "state": "preparing",
+    "target_digest": "e9207daa35c5a2bd451e7167656b486b5b9bd902fa3f8d205dac0e6e7df43f9e"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Radius two is included and radius one lies outside the conjecture recorded here.",
+      "clause": "integer-radius",
+      "conclusion": "The conclusion asserts the greatest admissible length for each radius individually.",
+      "definitions": "The radius is an integer and indexes the family of admissible length sets.",
+      "dependencies": "Theorem Three supplies the radius range used by the conjectural sentence on page four.",
+      "hypotheses": "The radius restriction begins at two, exactly as in Theorem Three.",
+      "nonvacuity": "There are eligible integers of both parities, starting at two and three.",
+      "quantifiers": "The outer universal quantifier covers every integer radius satisfying the lower bound.",
+      "scope_and_credit": "The radius range belongs to the longest-length clause proposed by Benjamin Girard and Alain Plagne.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The weak inequalities include both endpoint faces in each coordinate and allow the zero vector.",
+      "clause": "integer-box",
+      "conclusion": "Each witness of an admissible length is formed entirely of vectors in the stated box.",
+      "definitions": "A function on three indices with integer values represents an integer vector, and the absolute-value bound gives the symmetric box.",
+      "dependencies": "The inclusive interval and the Cartesian product defining the box are given in Section One.",
+      "hypotheses": "The coordinate bounds are imposed at an eligible radius for every term of the sequence.",
+      "nonvacuity": "The box contains the zero vector, and the constructions of Theorem Three use vectors in it.",
+      "quantifiers": "Every vector of positive multiplicity satisfies the coordinate bounds for all three coordinates.",
+      "scope_and_credit": "This is the three-dimensional box in Girard and Plagne's Theorem Three and the subsequent conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A vector of zero multiplicity contributes zero and a singleton has length one.",
+      "clause": "multiplicities-and-length",
+      "conclusion": "The lengths compared by the target count every occurrence, including repeated copies of one vector.",
+      "definitions": "Natural multiplicities record repeated terms, and their integer-cast sum counts all occurrences.",
+      "dependencies": "Section One defines length as the number of entries in the finite list, which equals the sum of multiplicities.",
+      "hypotheses": "Support vectors satisfy the box constraints and the sequence satisfies the zero-sum and minimality conditions.",
+      "nonvacuity": "A finite list gives a multiplicity function and a finite list can be reconstructed from any such function.",
+      "quantifiers": "Each length in the set has a witness consisting of a finitely supported function of natural multiplicities.",
+      "scope_and_credit": "The representation preserves the authors' length notion, and ordering is immaterial to length and zero sum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty sequence is excluded and the singleton consisting of zero satisfies both conjuncts.",
+      "clause": "nonempty-zero-sum",
+      "conclusion": "These two conjuncts restrict the witnesses to nonempty zero-sum sequences before the minimality test.",
+      "definitions": "The zero multiplicity function is empty and the total adds each vector with its integer-cast multiplicity.",
+      "dependencies": "Section One defines the sequence sum, which equals the sum of multiplicity-weighted vectors.",
+      "hypotheses": "A nonempty witness lies within the box and must also satisfy the condition on proper subsequences.",
+      "nonvacuity": "The zero-vector singleton witnesses nonemptiness of the length set at every admissible radius.",
+      "quantifiers": "Every witness for a length must satisfy both nonemptiness and vanishing vector sum.",
+      "scope_and_credit": "These are the underlying zero-sum sequences in the original authors' conjecture on three-dimensional boxes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated vectors can be partially selected. The empty and full selections are excluded.",
+      "clause": "proper-subsequences",
+      "conclusion": "The vector sum of each eligible nonempty proper subsequence must be nonzero.",
+      "definitions": "Selecting occurrences gives submultiplicities, and every pointwise bounded choice is realized by an occurrence subset.",
+      "dependencies": "Section One defines minimality by the sums over nonempty strict subsets of sequence positions.",
+      "hypotheses": "The submultiset must differ from both zero and the full original multiplicity function.",
+      "nonvacuity": "A zero-vector singleton is minimal because it has no nonempty proper subsequence.",
+      "quantifiers": "The target tests every submultiset whose multiplicity is pointwise bounded by the original multiplicity.",
+      "scope_and_credit": "This models the authors' condition by occurrences, including sequences with repeated vectors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Witnesses with any finite number of distinct vectors are eligible whenever they meet the defining conditions.",
+      "clause": "unrestricted-greatest-length",
+      "conclusion": "The claimed value is attained and every admissible length is at most that value.",
+      "definitions": "Being greatest means membership together with an upper bound in integer order. The length set permits any support size.",
+      "dependencies": "Section One defines the ordinary Davenport constant and Section Two distinguishes the one with prescribed support size.",
+      "hypotheses": "Witnesses obey the box, nonemptiness, total sum and proper subsequence conditions.",
+      "nonvacuity": "Theorem Three supplies an attained length, and the conjecture requires an upper bound valid for all support sizes.",
+      "quantifiers": "At each radius the upper bound applies universally to lengths of witnesses across all support sizes.",
+      "scope_and_credit": "This is the first conjectural clause on page four. The next clause separately asks for extremal uniqueness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Three is the first eligible odd radius and the proposed greatest length there is three hundred sixteen.",
+      "clause": "odd-radius-value",
+      "conclusion": "At an odd radius the greatest admissible length is asserted to equal the odd construction length.",
+      "definitions": "The cubic, quadratic, linear and constant coefficients are sixteen, negative sixteen, ten and negative two.",
+      "dependencies": "The first branch of Theorem Three and the calculation on printed page fourteen give this polynomial.",
+      "hypotheses": "The lower bound on the radius and the odd remainder select this branch at each admissible odd radius.",
+      "nonvacuity": "The odd construction gives an attained length at every such radius and maximality requires the universal upper bound.",
+      "quantifiers": "The odd branch applies for every eligible radius whose remainder modulo two is one.",
+      "scope_and_credit": "Girard and Plagne obtain the attained lower bound and conjecture longest length across all support sizes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two is the first eligible even radius and the proposed greatest length there is seventy-nine.",
+      "clause": "even-radius-value",
+      "conclusion": "At an even radius the greatest admissible length is asserted to equal the even construction length.",
+      "definitions": "The cubic, quadratic, linear and constant coefficients are sixteen, negative sixteen, eight and negative one.",
+      "dependencies": "The second branch of Theorem Three and the calculation on printed page seventeen give this polynomial.",
+      "hypotheses": "For an eligible radius, the alternate branch of the remainder test selects exactly the even integers.",
+      "nonvacuity": "The even construction gives an attained length at every such radius and maximality requires the universal upper bound.",
+      "quantifiers": "The even branch applies for every eligible radius whose remainder modulo two is zero.",
+      "scope_and_credit": "Girard and Plagne give the even construction and leave its analogous minimality argument to the reader.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "40f4979a286626020cd5b515c77f8e32aca9dbd34c25576256cc8d48374ae560",
+  "repository": "lean4human/L4H-20261211-201146-4D84-GirardPlagneExactDavenportConstantOfThreeDimensionalBoxes",
+  "reviewer_operation": "site-review-Adw3pC3YyDCda-S7LV8flKriauhyJA16JbxYHyLkML0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first conjectural clause on printed page four identifies the ordinary Davenport constant with the construction lengths of Theorem Three for every integer radius at least two. Sections One and Two distinguish arbitrary and prescribed support. Theorem Three and Section Four give both parity polynomials. The Lean target captures coordinate membership, repeated occurrences, zero sum and minimality, and requires both attainment and the upper bound at each radius. The next clause on page four separately asks for classification up to symmetry and reordering, and the paragraph after Theorem Five poses the fixed-support limit problem.",
+  "source_digest": "d346d1805e88035c2232c2a11a4de0ca61a2eff3873bda0cab903a284f776d12",
+  "target_id": "proposition"
+}
